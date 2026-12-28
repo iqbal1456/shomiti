@@ -1,0 +1,226 @@
+
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#12386b">
+  <title>বাৎসরিক সমবায় সমিতি | ERP</title>
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <div class="app">
+
+    <aside class="sidebar">
+     
+<div class="brand">
+  <div class="brand-logo">ব</div>
+
+  <div>
+    <h2 data-translate="societyName">
+      বাৎসরিক সমবায় সমিতি
+    </h2>
+
+    <p data-translate="appSubtitle">
+      সমিতি ব্যবস্থাপনা ERP
+    </p>
+  </div>
+</div>
+
+
+      <nav class="navigation">
+  <button class="nav-item active" data-page="dashboard">
+    ▦ <span class="nav-text">ড্যাশবোর্ড</span>
+  </button>
+
+  <button class="nav-item" data-page="members">
+    ♙ <span class="nav-text">সদস্য ব্যবস্থাপনা</span>
+  </button>
+
+  <button class="nav-item" data-page="savings">
+    ৳ <span class="nav-text">সঞ্চয় ব্যবস্থাপনা</span>
+  </button>
+
+  <button class="nav-item" data-page="investment">
+  ⇄ <span class="nav-text">বিনিয়োগ ও তহবিল</span>
+</button>
+
+  <button class="nav-item" data-page="loans">
+    ⇄ <span class="nav-text">ঋণ ও কিস্তি</span>
+  </button>
+
+  <button class="nav-item" data-page="accounts">
+    ▤ <span class="nav-text">আয়-ব্যয় ও ক্যাশবুক</span>
+  </button>
+
+  <button class="nav-item" data-page="reports">
+    ▥ <span class="nav-text">রিপোর্ট</span>
+  </button>
+
+  <button class="nav-item" data-page="settings">
+    ⚙ <span class="nav-text">সেটিংস ও ডেটা</span>
+  </button>
+</nav>
+
+      <div class="sidebar-footer">
+        <span class="status-dot"></span>
+      </div>
+    </aside>
+
+    <main class="main-content">
+
+      <header class="topbar">
+        <div>
+          <p class="eyebrow" data-translate="appSubtitle">সমবায় সমিতি ব্যবস্থাপনা</p>
+          <h1 id="page-title">ড্যাশবোর্ড</h1>
+        </div>
+
+        <div class="top-actions">
+          <div class="language-switch">
+  <button id="lang-bn">বাংলা</button>
+  <button id="lang-en">English</button>
+</div>
+          <div class="date-slider" id="date-slider">
+            <button id="prev-date" aria-label="আগের তারিখ">‹</button>
+            <div class="date-info">
+              <span id="date-type">ইংরেজি তারিখ</span>
+              <strong id="date-value">তারিখ লোড হচ্ছে...</strong>
+            </div>
+            <button id="next-date" aria-label="পরের তারিখ">›</button>
+          </div>
+
+          
+<button class="primary-btn" id="new-transaction">
+  <span aria-hidden="true">+</span>
+  <span data-translate="newTransaction">নতুন লেনদেন</span>
+</button>
+
+        </div>
+      </header>
+
+     
+<section class="welcome-banner">
+    <div>
+        <p data-translate="greeting">স্বাগতম</p>
+        <h2 data-translate="bannerTitle">আপনার সমিতির আজকের চিত্র</h2>
+        <span data-translate="bannerText">সদস্য, সঞ্চয় ও লেনদেন এক জায়গায় পরিচালনা করুন।</span>
+    </div>
+    <div class="banner-symbol"></div>
+</section>
+
+
+      <section class="stats-grid">
+        <article class="stat-card">
+          <div class="stat-heading">
+            <span data-translate="totalMembers">মোট সদস্য</span>
+            <span class="stat-icon blue">♙</span>
+          </div>
+          <h2 id="total-members">০</h2>
+          <p data-translate="registeredMembers">নিবন্ধিত সদস্য</p>
+        </article>
+
+        <article class="stat-card">
+          <div class="stat-heading">
+            <span data-translate="totalSavings">মোট সঞ্চয়</span>
+            <span class="stat-icon green">৳</span>
+          </div>
+          <h2 id="total-savings">৳ ০</h2>
+          <p data-translate="savingsDescription">সঞ্চয় জমা - উত্তোলন</p>
+        </article>
+
+        <article class="stat-card">
+          <div class="stat-heading">
+            <span data-translate="totalLoans">বকেয়া ঋণ</span>
+            <span class="stat-icon orange">⇄</span>
+          </div>
+          <h2 id="total-loans">৳ ০</h2>
+          <p data-translate="loanDescription">বকেয়া ঋণের হিসাব</p>
+        </article>
+
+        <article class="stat-card">
+          <div class="stat-heading">
+            <span data-translate="cashBalance">নগদ ব্যালেন্স</span>
+            <span class="stat-icon purple">▣</span>
+          </div>
+          <h2 id="cash-balance">৳ ০</h2>
+          <p data-translate="cashDescription">আয় - ব্যয় + অন্যান্য হিসাব</p>
+        </article>
+      </section>
+
+      <section class="content-grid">
+        <article class="panel">
+          <h3 data-translate="quickActions">দ্রুত কাজ</h3>
+          <p class="muted" data-translate="quickActionsSubtitle">প্রায় ব্যবহৃত কার্যক্রম</p>
+
+          <div class="quick-grid">
+            <button class="quick-action" data-page="members">
+              <span class="stat-icon blue">♙</span>
+              <strong data-translate="newMember">নতুন সদস্য</strong>
+              <small data-translate="memberRegistration">সদস্য নিবন্ধন</small>
+            </button>
+
+            <button class="quick-action" data-page="savings">
+              <span class="stat-icon green">৳</span>
+              <strong data-translate="depositSavings">সঞ্চয় জমা</strong>
+              <small data-translate="depositEntry">জমার এন্ট্রি</small>
+            </button>
+
+            <button class="quick-action" data-page="loans">
+              <span class="stat-icon orange">⇄</span>
+              <strong data-translate="loanManagement">ঋণ ব্যবস্থাপনা</strong>
+              <small data-translate="loanAndInstallment">ঋণ ও কিস্তি</small>
+            </button>
+
+            <button class="quick-action" data-page="accounts">
+              <span class="stat-icon purple">▤</span>
+            <strong data-translate="newExpense">নতুন ব্যয়</strong>
+            <small data-translate="expenseEntry">খরচের হিসাব</small>
+            </button>
+          </div>
+        </article>
+
+        <article class="panel">
+          <div class="panel-heading">
+            <div>
+              <h3 data-translate="recentTransactions">সাম্প্রতিক লেনদেন</h3>
+              <p class="muted" data-translate="latestEntries">সর্বশেষ এন্ট্রিগুলো</p>
+            </div>
+            <button class="text-btn" data-page="reports">
+            <span data-translate="viewAll">সব দেখুন</span> →
+          </button>
+          </div>
+
+         <div id="recent-transactions" class="empty-state" data-translate="noTransactions">
+          এখানে কোনো লেনদেন নেই
+         </div>
+        </article>
+      </section>
+
+      <section class="page-content panel" id="page-content" hidden></section>
+
+      <footer class="footer">
+    © <span id="footer-year"></span>
+    <span data-translate="societyName">বাৎসরিক সমবায় সমিতি</span>
+
+    <span class="developer-credit">
+        Developed by MD. Iqbal Hasan Sarker |
+        Mob: 01614134616 |
+        Salanga Software Developer WhatsApp Group
+    </span>
+    </footer>
+
+    </main>
+  </div>
+
+  <script src="js/calendar.js"></script>
+<script src="js/members.js"></script>
+<script src="js/xlsx.full.min.js"></script>
+<script src="js/savings.js"></script>
+<script src="js/investment.js"></script>
+<script src="js/loans.js"></script>
+<script src="js/app.js"></script>
+<script src="js/reset-test-data.js"></script>
+</body>
+</html>
